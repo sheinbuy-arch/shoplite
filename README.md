@@ -1,6 +1,16 @@
 # ShopLite
 
+[![PHP lint](https://github.com/sheinbuy-arch/shoplite/actions/workflows/php-lint.yml/badge.svg)](https://github.com/sheinbuy-arch/shoplite/actions/workflows/php-lint.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![PHP 7.4+](https://img.shields.io/badge/PHP-7.4%2B-777bb4.svg)](docs/installation.md)
+
 **An open-source, self-hosted alternative to Shopify — rewritten from scratch in PHP + MySQL.**
+
+![Storefront](docs/screenshots/storefront-home.png)
+
+| Product page | Admin dashboard |
+| --- | --- |
+| ![Product page](docs/screenshots/product-page.png) | ![Admin dashboard](docs/screenshots/admin-dashboard.png) |
 
 No monthly SaaS fees. No platform lock-in. No commission on your sales.
 You own your store, your data, and your server.
@@ -29,6 +39,19 @@ The storefront is in English (for overseas buyers); the admin panel is currently
 - SQLite is supported for local demo only — use MySQL for a real store
 
 ## Installation
+
+Try it locally with Docker (PHP + MySQL, one command):
+
+```bash
+git clone https://github.com/sheinbuy-arch/shoplite.git
+cd shoplite
+docker compose up --build
+# then open http://localhost:8080/install.php
+```
+
+For production, see the full [installation guide](docs/installation.md).
+Also see [theme development](docs/themes.md) and
+[migrating from Shopify](docs/shopify-import.md).
 
 1. Download the latest release and upload the files to your web root.
 2. Create an empty MySQL database.
