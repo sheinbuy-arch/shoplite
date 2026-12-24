@@ -1,0 +1,21 @@
+# ShopLite 独立站 - Apache 伪静态
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteBase /
+# 禁止直接访问内部目录与配置
+RewriteRule ^(inc|data|modules)/ - [F,L]
+RewriteRule ^(config\.php|install\.lock)$ - [F,L]
+# 已存在的文件/目录直接访问（主题 assets、uploads、install.php 等）
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+# 其余全部交给 index.php 路由（含 robots.txt 等自定义文件路径）
+RewriteRule ^(.*)$ index.php?r=$1 [QSA,L]
+</IfModule>
+
+<FilesMatch "^(config\.php|install\.lock)$">
+  Require all denied
+</FilesMatch>
+RedirectMatch 403 ^/(data|inc|modules)/
+
+Options -Indexes

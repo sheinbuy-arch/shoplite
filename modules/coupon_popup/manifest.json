@@ -1,0 +1,30 @@
+{
+  "key": "coupon_popup",
+  "name": "优惠券弹窗",
+  "description": "进站弹窗展示优惠码，可一键复制",
+  "version": "1.2.0",
+  "author": "ShopLite",
+  "hooks": [
+    "bottom"
+  ],
+  "config_fields": [
+    {
+      "key": "code",
+      "label": "优惠码",
+      "type": "text",
+      "default": "WELCOME10"
+    },
+    {
+      "key": "title",
+      "label": "弹窗标题",
+      "type": "text",
+      "default": "10% off your first order"
+    },
+    {
+      "key": "delay",
+      "label": "延迟秒数",
+      "type": "number",
+      "default": 3
+    }
+  ]
+}

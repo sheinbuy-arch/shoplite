@@ -1,0 +1,18 @@
+{
+  "key": "sticky_atc",
+  "name": "详情页漂浮加购按钮",
+  "description": "详情页滚动后底部固定加购条",
+  "version": "1.2.0",
+  "author": "ShopLite",
+  "hooks": [
+    "product"
+  ],
+  "config_fields": [
+    {
+      "key": "text",
+      "label": "按钮文字",
+      "type": "text",
+      "default": "Add to cart"
+    }
+  ]
+}

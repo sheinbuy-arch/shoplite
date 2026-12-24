@@ -1,0 +1,11 @@
+{
+  "key": "recommend",
+  "name": "商品智能推荐",
+  "description": "详情页按同分类+同标签+销量增强相关推荐",
+  "version": "1.2.0",
+  "author": "ShopLite",
+  "hooks": [
+    "product"
+  ],
+  "config_fields": []
+}

@@ -1,0 +1,24 @@
+{
+  "key": "countdown",
+  "name": "限时倒计时条",
+  "description": "前台顶部显示活动倒计时",
+  "version": "1.2.0",
+  "author": "ShopLite",
+  "hooks": [
+    "top"
+  ],
+  "config_fields": [
+    {
+      "key": "text",
+      "label": "倒计时文案",
+      "type": "text",
+      "default": "Sale ends in"
+    },
+    {
+      "key": "hours",
+      "label": "时长（小时）",
+      "type": "number",
+      "default": 24
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "key": "gift",
+  "name": "赠品活动",
+  "description": "购物车满额自动加入赠品（0 元行）",
+  "version": "1.2.0",
+  "author": "ShopLite",
+  "hooks": [
+    "checkout"
+  ],
+  "config_fields": [
+    {
+      "key": "threshold",
+      "label": "满额门槛",
+      "type": "number",
+      "default": 100
+    },
+    {
+      "key": "product_id",
+      "label": "赠品商品",
+      "type": "product",
+      "default": 0
+    }
+  ]
+}

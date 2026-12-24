@@ -1,0 +1,30 @@
+{
+  "key": "exit_intent",
+  "name": "离开意图弹窗",
+  "description": "鼠标移出顶部时弹出挽留文案/优惠码",
+  "version": "1.2.0",
+  "author": "ShopLite",
+  "hooks": [
+    "bottom"
+  ],
+  "config_fields": [
+    {
+      "key": "title",
+      "label": "弹窗标题",
+      "type": "text",
+      "default": "Before you go"
+    },
+    {
+      "key": "body",
+      "label": "挽留文案",
+      "type": "text",
+      "default": "Use code WELCOME10 for 10% off."
+    },
+    {
+      "key": "code",
+      "label": "优惠码",
+      "type": "text",
+      "default": "WELCOME10"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "key": "bundle",
+  "name": "捆绑组合优惠",
+  "description": "同时购买指定两件商品立减，结账逐行显示",
+  "version": "1.2.0",
+  "author": "ShopLite",
+  "hooks": [
+    "product",
+    "checkout"
+  ],
+  "config_fields": [
+    {
+      "key": "product_a",
+      "label": "商品 A",
+      "type": "product",
+      "default": 0
+    },
+    {
+      "key": "product_b",
+      "label": "商品 B",
+      "type": "product",
+      "default": 0
+    },
+    {
+      "key": "discount",
+      "label": "立减金额",
+      "type": "number",
+      "default": 10
+    }
+  ]
+}

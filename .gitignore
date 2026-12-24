@@ -1,0 +1,9 @@
+# Never commit live store configuration or data
+config.php
+install.lock
+data/
+uploads/*
+!uploads/.htaccess
+*.log
+*.sqlite
+.DS_Store

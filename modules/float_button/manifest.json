@@ -1,0 +1,24 @@
+{
+  "key": "float_button",
+  "name": "客服悬浮按钮",
+  "description": "前台右下角 WhatsApp / 邮箱悬浮按钮 + 回到顶部",
+  "version": "1.2.0",
+  "author": "ShopLite",
+  "hooks": [
+    "bottom"
+  ],
+  "config_fields": [
+    {
+      "key": "whatsapp",
+      "label": "WhatsApp 号码（国际格式纯数字）",
+      "type": "text",
+      "default": ""
+    },
+    {
+      "key": "email",
+      "label": "客服邮箱（留空用店铺邮箱）",
+      "type": "text",
+      "default": ""
+    }
+  ]
+}

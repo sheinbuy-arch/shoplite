@@ -1,0 +1,11 @@
+{
+  "key": "recent_purchase",
+  "name": "最近购买弹窗",
+  "description": "前台左下角轮播真实订单购买提示（无订单不显示）",
+  "version": "1.2.0",
+  "author": "ShopLite",
+  "hooks": [
+    "bottom"
+  ],
+  "config_fields": []
+}

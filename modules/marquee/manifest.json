@@ -1,0 +1,18 @@
+{
+  "key": "marquee",
+  "name": "公告跑马灯",
+  "description": "公告栏文字滚动播放",
+  "version": "1.2.0",
+  "author": "ShopLite",
+  "hooks": [
+    "top"
+  ],
+  "config_fields": [
+    {
+      "key": "text",
+      "label": "跑马灯文案",
+      "type": "text",
+      "default": "Free shipping worldwide · 30-day returns · Secure checkout"
+    }
+  ]
+}
