@@ -1,0 +1,28 @@
+# Try ShopLite locally in one command:
+#   docker compose up --build
+# Then open http://localhost:8080/install.php and use:
+#   Database host: db   Database: shoplite   User: shoplite   Password: shoplite-demo
+# After installing, delete install.php and upgrade.php inside the container
+# (or just stop the demo — these credentials are for local evaluation only).
+services:
+  web:
+    build: .
+    ports:
+      - "8080:80"
+    depends_on:
+      - db
+    volumes:
+      - uploads:/var/www/html/uploads
+  db:
+    image: mysql:8.0
+    environment:
+      MYSQL_DATABASE: shoplite
+      MYSQL_USER: shoplite
+      MYSQL_PASSWORD: shoplite-demo
+      MYSQL_ROOT_PASSWORD: shoplite-root-demo
+    volumes:
+      - db-data:/var/lib/mysql
+
+volumes:
+  uploads:
+  db-data:
